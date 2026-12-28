@@ -4,8 +4,8 @@ class special_number{
 		int rem = 0;
 		int sum = 0;
 		for (int i = 0; i<4; i++){
-			number = number/10;
 			rem = number%10;
+			number = number/10;
 			sum = sum+rem;
 		}
 		if (sum%2 == 0){
